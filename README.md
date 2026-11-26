@@ -12,6 +12,27 @@ Light, fast, easy, and powerful.
 You do not need another language.
 PRiTE has everything.
 
+## How to Use PRiTE
+
+### Method 1: Clone from GitLab in VS Code
+
+1. Open VS Code
+2. Press Cmd + Shift + P
+3. Type Git: Clone
+4. Paste https://gitlab.com/kaptenamv/prite.git
+5. Open the folder
+6. In Terminal run:
+   cargo build --release
+   ./target/release/PRiTE run test.prite
+
+### Method 2: Install PRiTE Extension from Marketplace
+
+1. Open VS Code
+2. Open Extensions (Cmd + Shift + X)
+3. Search PRiTE
+4. Click Install
+5. Open a .prite file and click Run
+
 ## Features
 
 - Light: 1.8MB only
@@ -59,3 +80,23 @@ prite run examples/all_in_one.prite
 - Python: slow and heavy for AI
 
 ## Made by Kapten
+## How to Use PRiTE
+
+### Method 1: Clone from GitLab in VS Code
+
+1. Open VS Code
+2. Press Cmd + Shift + P
+3. Type Git: Clone
+4. Paste https://gitlab.com/kaptenamv/prite.git
+5. Open the folder
+6. In Terminal run:
+   cargo build --release
+   ./target/release/PRiTE run test.prite
+
+### Method 2: Install PRiTE Extension from Marketplace
+
+1. Open VS Code
+2. Open Extensions (Cmd + Shift + X)
+3. Search PRiTE
+4. Click Install
+5. Open a .prite file and click Run
