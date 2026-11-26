@@ -1,0 +1,28 @@
+# Real 2D window demo
+let x = 100
+let y = 100
+let vx = 120
+let vy = 0
+
+window 640 480 "PRiTE Real Game" {
+    let dt = dt
+    let vy = apply_gravity(vy, dt)
+    let pos = move(x, y, vx, vy, dt)
+    let x = pos[0]
+    let y = pos[1]
+
+    if y > 480 {
+        let y = 0
+        let vy = 0
+        spawn particles 30 at x y "explosion"
+        play "bounce.wav"
+    }
+
+    clear 10 10 30
+    circle x y 12 0 200 255
+    rect 50 400 200 20 0 255 100
+
+    if mouse_down {
+        spawn particles 5 at mouse_x mouse_y "spark"
+    }
+}

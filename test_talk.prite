@@ -1,0 +1,6 @@
+print "What is your name?"
+let name = input
+print "Hello " + name
+let games = ["GTA" "FIFA" "PRiTE Game"]
+print games
+print games[0]

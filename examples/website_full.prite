@@ -1,0 +1,44 @@
+make website "My PRiTE Site" {
+    style {
+        color "#ffffff"
+        background "#14120D"
+        font "Verdana"
+    }
+
+    page "Home" {
+        text "Welcome to my website"
+        image "logo.png" "Logo"
+        link "About" "about.html"
+        button "Click Me" "https://example.com"
+    }
+
+    make shop {
+        product "T-Shirt" 19.99
+        product "Mug" 9.50
+        cart
+        buy "Checkout"
+    }
+
+    make blog {
+        post "Hello World" "This is my first post"
+        post "PRiTE" "Building a language"
+    }
+
+    make portfolio {
+        gallery {
+            image "work1.png" "Work 1"
+            image "work2.png" "Work 2"
+        }
+    }
+
+    page "Interactive" {
+        text "Interactive demo"
+        alert "Hello from PRiTE"
+        toggle "box"
+        field "Type here" "liveout"
+        text "You typed: "
+        button "Click Me" "https://example.com"
+    }
+}
+
+print "Website generated"

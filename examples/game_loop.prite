@@ -1,0 +1,22 @@
+# Simple game loop demo
+let health = 10
+let turns = 0
+
+func status {
+    print "Health: " + health + "  Turn: " + turns
+}
+
+while health > 0 {
+    status
+    let health = health - 3
+    let turns = turns + 1
+    if health <= 0 {
+        print "Game over"
+    }
+}
+
+print "Total turns: " + turns
+
+for i in range(5) {
+    print "reward " + i
+}

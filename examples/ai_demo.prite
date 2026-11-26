@@ -1,0 +1,25 @@
+# AI demo
+ai chat "hello"
+ai chat "what is your name"
+ai generate "story"
+ai generate "dialogue"
+ai help "let x"
+
+# AI enemy chase in a mini loop
+let ex = 0
+let ey = 0
+let px = 5
+let py = 5
+let i = 0
+while i < 3 {
+    let pos = ai_chase(ex, ey, px, py, 1)
+    let ex = pos[0]
+    let ey = pos[1]
+    print "enemy at " + ex + " " + ey
+    let i = i + 1
+}
+
+let dod = ai_dodge(ex, ey, px, py, 1)
+print "dodge to " + dod[0] + " " + dod[1]
+
+print ai_chat("tell me about games")

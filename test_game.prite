@@ -1,0 +1,8 @@
+func jump {
+    print "Player Jump"
+}
+let score = 0
+for i in range(3) {
+    jump
+    print "Score Up"
+}

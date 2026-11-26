@@ -1,0 +1,22 @@
+# All-in-one demo
+make app mobile {
+    text "Mobile App"
+    button "Tap Me"
+}
+
+make app desktop {
+    text "Desktop App"
+    button "Click"
+}
+
+save data "player" "Kapten"
+load data "player"
+
+table "users"
+
+join "localhost" 8080
+send "hello from PRiTE"
+
+gamepad
+video "intro.mp4"
+camera

@@ -1,0 +1,32 @@
+# Physics, sound, particles, save demo
+let gravity = 9.8
+let player_x = 0
+let player_y = 0
+let vx = 2
+let vy = 0
+
+func tick {
+    let vy = apply_gravity(vy, 1)
+    let pos = move(player_x, player_y, vx, vy)
+    let player_x = pos[0]
+    let player_y = pos[1]
+    print "pos " + player_x + " " + player_y
+}
+
+play "jump.wav"
+spawn particles 20 at player_x player_y "explosion"
+
+if collide(player_x, player_y, 1, 1, 5, 5, 1, 1) {
+    print "collision!"
+    play sound "hit.wav"
+    spawn particles 10 at 5 5 "spark"
+}
+
+tick
+tick
+
+save "savegame.prite"
+print "saved"
+
+load "savegame.prite"
+print "loaded x=" + player_x

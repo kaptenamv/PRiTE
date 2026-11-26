@@ -1,0 +1,15 @@
+# 3D world demo
+world3d 640 480 {
+    ground
+    cube 4 0 8 2 255 80 80
+    cube 7 0 8 2 80 255 80
+    cube 10 0 8 2 80 80 255
+    cube 4 2 8 2 255 255 80
+    cube 7 2 10 2 255 100 255
+    sphere 9 4 9 1.2 0 200 255
+
+    move3d 5
+    if key_space {
+        jump 7
+    }
+}

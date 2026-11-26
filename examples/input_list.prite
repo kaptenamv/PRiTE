@@ -1,0 +1,13 @@
+let player = input "Player name: "
+print "Welcome " + player
+
+let items = ["sword" "shield" "potion"]
+print "Inventory:"
+print items
+print "First item: " + items[0]
+
+let count = 0
+while count < 3 {
+    print items[count]
+    let count = count + 1
+}
