@@ -1,4 +1,4 @@
-![PRiTE Logo](logo.png)
+![PRiTE Cover](cover.png)
 
 # PRiTE
 
