@@ -1,0 +1,61 @@
+{
+  "name": "prite",
+  "displayName": "PRiTE",
+  "description": "PRiTE language support for VS Code: syntax highlighting, Run button, and snippets for the PRiTE programming language.",
+  "version": "0.0.1",
+  "publisher": "kaptenamv",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onLanguage:prite"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "prite",
+        "aliases": [
+          "PRiTE",
+          "prite"
+        ],
+        "extensions": [
+          ".prite"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "prite",
+        "scopeName": "source.prite",
+        "path": "./syntaxes/prite.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "prite.run",
+        "title": "Run PRiTE File",
+        "icon": "media/play.svg"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "prite.run",
+          "when": "resourceLangId == prite",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/kaptenamv/prite.git"
+  }
+}
