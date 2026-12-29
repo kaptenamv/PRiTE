@@ -5,6 +5,21 @@
 Write Easy, Work Strong
 Fast Easy Safe
 
+```prite
+let name = "World"
+print "Hello, " + name
+
+make app mobile {
+    text "Mobile App"
+    button "Tap Me"
+}
+
+make app desktop {
+    text "Desktop App"
+    button "Click"
+}
+```
+
 PRiTE is a new programming language.
 Light, fast, easy, and powerful.
 1.8MB only.

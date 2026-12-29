@@ -1,4 +1,6 @@
+.DS_Store
 target/
-savegame.prite
-index.html
-app_mobile.html
+*.vsix
+prite.db
+users.table
+README-backup.md
