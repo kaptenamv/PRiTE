@@ -19,33 +19,18 @@ let name = "World"
 print "Hello, " + name
 ```
 
-## A clothing shop in 23 lines
+## What can you build with PRiTE?
 
-23 lines of PRiTE generate a full clothing shop website with a real
-rotating 3D product, 4 color variants, products, cart and checkout.
-No HTML. No JavaScript.
+PRiTE is strong, light, and fast. Write little code, get a big result.
 
-```prite
-make website "KAPTEN Wear" {
-    page "Home" {
-        model3d "assets/tshirt.glb"
-    }
-    make shop {
-        product "PRiTE T-Shirt" 35.00
-        cart
-        buy "Checkout"
-    }
-}
-```
+- **Games**: 2D and 3D, physics, sound, particles, camera, shadows
+- **Web**: websites, shops, blogs, portfolios, interactive pages
+- **AI**: chat, generate, help, smart enemies
+- **Apps**: mobile and desktop apps
+- **Data and more**: database, multiplayer, controller, video and camera
 
-Run it:
-
-```bash
-./target/release/prite run examples/clothing_shop.prite
-python3 -m http.server 8765
-```
-
-Then open http://localhost:8765 and drag the t-shirt.
+Clean and simple syntax, instant start, no heavy setup, and one clear
+error with its solution when something goes wrong.
 
 ## How to Use PRiTE
 
@@ -71,7 +56,7 @@ Then open http://localhost:8765 and drag the t-shirt.
 ## Features
 
 - Light: 1.8MB only
-- Fast: Built in Rust, runs fast
+- Fast: runs fast, starts instantly
 - Easy: Simple commands like let, print, if
 - One clear error with solution
 
@@ -129,7 +114,7 @@ cargo build --release
 
 - PRiTE: 1.8MB
 - C++: 1GB+
-- JavaScript: 100MB for interactive website
+- JavaScript: 100MB+ of tools
 - Python: slow and heavy for AI
 
 ## Made by Kapten
