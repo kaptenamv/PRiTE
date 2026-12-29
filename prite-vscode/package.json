@@ -2,7 +2,7 @@
   "name": "prite",
   "displayName": "PRiTE",
   "description": "PRiTE language support for VS Code: syntax highlighting, Run button, and snippets for the PRiTE programming language.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "kaptenamv",
   "engines": {
     "vscode": "^1.74.0"

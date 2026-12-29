@@ -10,7 +10,7 @@
 
 **PRiTE** language support for Visual Studio Code: syntax highlighting, a Run button, and snippets for the PRiTE programming language.
 
-> Write Easy, Work Strong — Fast, Easy, Safe. PRiTE is a light (1.8MB) programming language built in Rust.
+> Write Easy, Work Strong — Fast, Easy, Safe. PRiTE is a light (1.8MB) programming language.
 
 ## Features
 
