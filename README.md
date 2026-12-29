@@ -9,6 +9,7 @@ Fast. Easy. Safe.
   <a href="https://marketplace.visualstudio.com/items?itemName=kaptenamv.prite"><img src="https://img.shields.io/badge/VS%20CODE-MARKETPLACE-2563EB?style=for-the-badge" height="42"></a>
   <a href="https://github.com/kaptenamv/PRiTE/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-macOS-7C3AED?style=for-the-badge&logo=apple&logoColor=white" height="42"></a>
   <a href="https://p.redotpay.com/m/JjONNWe22s"><img src="https://img.shields.io/badge/DONATE-SUPPORT%20PRiTE-C026D3?style=for-the-badge" height="42"></a>
+  <a href="https://maczone.app/apps/prite?ref=badge"><img src="https://maczone.app/badge.svg?theme=dark" alt="Featured on MacZone" height="42"></a>
   <a href="https://macbase.app/apps/prite?ref=badge"><img src="https://statics.macbase.app/badge/featured-on-macbase-dark.svg" alt="PRiTE is featured on MacBase" height="42"></a>
 </p>
 
