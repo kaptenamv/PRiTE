@@ -139,6 +139,10 @@ pub enum Stmt {
     Text {
         content: Expr,
     },
+    Model3D {
+        name: Expr,
+        color: Option<Expr>,
+    },
     Button {
         label: Expr,
         url: Option<Expr>,

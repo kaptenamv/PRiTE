@@ -255,6 +255,14 @@ impl Parser {
                 let content = self.expr()?;
                 Ok(Stmt::Text { content })
             }
+            Some(Token::Model3D) => {
+                self.advance();
+                let name = self.expr()?;
+                let color = if matches!(self.peek(), Some(Token::Str(_))) {
+                    Some(self.expr()?)
+                } else { None };
+                Ok(Stmt::Model3D { name, color })
+            }
             Some(Token::Button) => {
                 self.advance();
                 let label = self.expr()?;

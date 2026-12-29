@@ -78,6 +78,7 @@ pub fn tokenize(src: &str) -> Result<Vec<Token>, PriteError> {
                 "website" => Token::Website,
                 "page" => Token::Page,
                 "text" => Token::Text,
+                "model3d" => Token::Model3D,
                 "button" => Token::Button,
                 "image" => Token::Image,
                 "link" => Token::Link,

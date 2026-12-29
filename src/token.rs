@@ -35,6 +35,7 @@ pub enum Token {
     Website,
     Page,
     Text,
+    Model3D,
     Button,
     Image,
     Link,

@@ -1,0 +1,23 @@
+make website "KAPTEN Wear" {
+    style {
+        color "#211A4D"
+        background "#F3F0FF"
+        font "Verdana"
+    }
+
+    page "Home" {
+        text "New collection. Drag the shirt to rotate it in 3D."
+        model3d "assets/tshirt.glb"
+        button "Shop now" "#"
+    }
+
+    make shop {
+        product "PRiTE T-Shirt" 35.00
+        product "Black Hoodie" 79.00
+        product "Cap" 25.00
+        cart
+        buy "Checkout"
+    }
+}
+
+print "Clothing shop generated"
