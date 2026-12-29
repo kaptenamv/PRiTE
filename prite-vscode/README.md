@@ -1,5 +1,11 @@
 # PRiTE VS Code Extension
 
+<p align="center">
+  <a href="https://github.com/kaptenamv/PRiTE"><img src="https://img.shields.io/badge/GITHUB-PRiTE-7C3AED?style=for-the-badge&logo=github&logoColor=white" height="42"></a>
+  <a href="https://github.com/kaptenamv/PRiTE/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-macOS-2563EB?style=for-the-badge&logo=apple&logoColor=white" height="42"></a>
+</p>
+
+
 ![PRiTE Cover](https://raw.githubusercontent.com/kaptenamv/PRiTE/main/cover.png)
 
 **PRiTE** language support for Visual Studio Code: syntax highlighting, a Run button, and snippets for the PRiTE programming language.
