@@ -11,7 +11,6 @@ Fast. Easy. Safe.
   <a href="https://p.redotpay.com/m/JjONNWe22s"><img src="https://img.shields.io/badge/DONATE-SUPPORT%20PRiTE-C026D3?style=for-the-badge" height="42"></a>
 </p>
 <p align="center">
-  <a href="https://maczone.app/apps/prite?ref=badge" target="_blank"><img src="https://maczone.app/badge.svg?theme=dark" alt="Featured on MacZone" width="140" height="38" /></a>
   <a href="https://macbase.app/apps/prite?ref=badge"><img src="https://statics.macbase.app/badge/featured-on-macbase-dark.svg" alt="PRiTE is featured on MacBase" height="38"></a>
 </p>
 
