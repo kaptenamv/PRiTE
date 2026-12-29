@@ -11,8 +11,8 @@ Fast. Easy. Safe.
   <a href="https://p.redotpay.com/m/JjONNWe22s"><img src="https://img.shields.io/badge/DONATE-SUPPORT%20PRiTE-C026D3?style=for-the-badge" height="42"></a>
 </p>
 <p align="center">
-  <a href="https://maczone.app/apps/prite?ref=badge"><img src="https://maczone.app/badge.svg?theme=dark" alt="Featured on MacZone" height="32"></a>
-  <a href="https://macbase.app/apps/prite?ref=badge"><img src="https://statics.macbase.app/badge/featured-on-macbase-dark.svg" alt="PRiTE is featured on MacBase" height="42"></a>
+  <a href="https://maczone.app/apps/prite?ref=badge" target="_blank"><img src="https://maczone.app/badge.svg?theme=dark" alt="Featured on MacZone" width="200" height="54" /></a>
+  <a href="https://macbase.app/apps/prite?ref=badge"><img src="https://statics.macbase.app/badge/featured-on-macbase-dark.svg" alt="PRiTE is featured on MacBase" height="54"></a>
 </p>
 
 PRiTE is a new programming language. Light, fast, easy, and powerful.
