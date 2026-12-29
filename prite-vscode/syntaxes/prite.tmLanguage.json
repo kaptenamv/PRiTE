@@ -1,38 +1,72 @@
 {
   "name": "PRiTE",
   "scopeName": "source.prite",
-  "fileTypes": ["prite"],
+  "fileTypes": [
+    "prite"
+  ],
   "patterns": [
-    { "include": "#comments" },
-    { "include": "#strings" },
-    { "include": "#numbers" },
-    { "include": "#keywords" },
-    { "include": "#operators" }
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#operators"
+    }
   ],
   "repository": {
     "comments": {
       "patterns": [
-        { "name": "comment.line.number-sign.prite", "match": "#.*$" }
+        {
+          "name": "comment.line.number-sign.prite",
+          "match": "#.*$"
+        }
       ]
     },
     "strings": {
       "patterns": [
-        { "name": "string.quoted.double.prite", "begin": "\"", "end": "\"", "patterns": [{ "name": "constant.character.escape.prite", "match": "\\\\." }] }
+        {
+          "name": "string.quoted.double.prite",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.prite",
+              "match": "\\\\."
+            }
+          ]
+        }
       ]
     },
     "numbers": {
       "patterns": [
-        { "name": "constant.numeric.prite", "match": "\\b\\d+(\\.\\d+)?\\b" }
+        {
+          "name": "constant.numeric.prite",
+          "match": "\\b\\d+(\\.\\d+)?\\b"
+        }
       ]
     },
     "keywords": {
       "patterns": [
-        { "name": "keyword.control.prite", "match": "\\b(let|print|if|else|while|for|func|input|list)\\b" }
+        {
+          "name": "keyword.control.prite",
+          "match": "\\b(let|print|if|else|while|for|func|input|list|make|website|page|shop|product|cart|buy|model3d|game|sprite|scene|app|window|button|text|image|video|camera|database|table|ai|ask|server|client|connect|send|receive|true|false|return|break|continue)\\b"
+        }
       ]
     },
     "operators": {
       "patterns": [
-        { "name": "keyword.operator.prite", "match": "[+\\-*/=<>!&|]+" }
+        {
+          "name": "keyword.operator.prite",
+          "match": "[+\\-*/=<>!&|]+"
+        }
       ]
     }
   }

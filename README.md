@@ -5,6 +5,8 @@
 **Write Easy, Work Strong**
 Fast. Easy. Safe.
 
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-MARKETPLACE-2563EB?style=flat-square&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=kaptenamv.prite) [![Download for macOS](https://img.shields.io/badge/Download-macOS-7C3AED?style=flat-square&logo=apple&logoColor=white)](https://github.com/kaptenamv/PRiTE/releases/latest)
+
 PRiTE is a new programming language. Light, fast, easy, and powerful.
 1.8MB only. You do not need another language. PRiTE has everything.
 

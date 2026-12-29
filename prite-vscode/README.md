@@ -1,6 +1,6 @@
 # PRiTE VS Code Extension
 
-![PRiTE Cover](https://gitlab.com/kaptenamv/prite/-/raw/main/cover.png)
+![PRiTE Cover](https://raw.githubusercontent.com/kaptenamv/PRiTE/main/cover.png)
 
 **PRiTE** language support for Visual Studio Code: syntax highlighting, a Run button, and snippets for the PRiTE programming language.
 
@@ -67,7 +67,7 @@ for i in range(5) {
 
 ## Repository
 
-https://gitlab.com/kaptenamv/prite.git
+https://github.com/kaptenamv/PRiTE
 
 ## License
 
