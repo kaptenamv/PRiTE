@@ -2,43 +2,57 @@
 
 # PRiTE
 
-Write Easy, Work Strong
-Fast Easy Safe
+**Write Easy, Work Strong**
+Fast. Easy. Safe.
+
+PRiTE is a new programming language. Light, fast, easy, and powerful.
+1.8MB only. You do not need another language. PRiTE has everything.
 
 ```prite
 let name = "World"
 print "Hello, " + name
+```
 
-make app mobile {
-    text "Mobile App"
-    button "Tap Me"
-}
+## A clothing shop in 23 lines
 
-make app desktop {
-    text "Desktop App"
-    button "Click"
+23 lines of PRiTE generate a full clothing shop website with a real
+rotating 3D product, 4 color variants, products, cart and checkout.
+No HTML. No JavaScript.
+
+```prite
+make website "KAPTEN Wear" {
+    page "Home" {
+        model3d "assets/tshirt.glb"
+    }
+    make shop {
+        product "PRiTE T-Shirt" 35.00
+        cart
+        buy "Checkout"
+    }
 }
 ```
 
-PRiTE is a new programming language.
-Light, fast, easy, and powerful.
-1.8MB only.
+Run it:
 
-You do not need another language.
-PRiTE has everything.
+```bash
+./target/release/prite run examples/clothing_shop.prite
+python3 -m http.server 8765
+```
+
+Then open http://localhost:8765 and drag the t-shirt.
 
 ## How to Use PRiTE
 
-### Method 1: Clone from GitLab in VS Code
+### Method 1: Clone from 【entity-GitHub¦canonical_name=GitHub】 in VS Code
 
 1. Open VS Code
 2. Press Cmd + Shift + P
 3. Type Git: Clone
-4. Paste https://gitlab.com/kaptenamv/prite.git
+4. Paste https://github.com/kaptenamv/PRiTE.git
 5. Open the folder
 6. In Terminal run:
    cargo build --release
-   ./target/release/PRiTE run test.prite
+   ./target/release/prite run examples/hello.prite
 
 ### Method 2: Install PRiTE Extension from Marketplace
 
@@ -64,6 +78,7 @@ PRiTE has everything.
 
 - Websites, Shop, Blog, Portfolio
 - Interactive: alert, toggle, onclick, onhover, field
+- Real 3D products with model3d: rotate, zoom, change color
 
 ## AI
 
@@ -73,19 +88,36 @@ PRiTE has everything.
 
 - Mobile Apps, Desktop Apps, Database, Multiplayer, Controller, Video and Camera
 
+```prite
+make app mobile {
+    text "Mobile App"
+    button "Tap Me"
+}
+
+make app desktop {
+    text "Desktop App"
+    button "Click"
+}
+```
+
 ## Install
 
-git clone https://gitlab.com/kaptenamv/prite.git
-cd prite
+```bash
+git clone https://github.com/kaptenamv/PRiTE.git
+cd PRiTE
 cargo build --release
+```
 
 ## Examples
 
-prite run examples/hello.prite
-prite run examples/game_3d.prite
-prite run examples/website_full.prite
-prite run examples/ai_demo.prite
-prite run examples/all_in_one.prite
+```bash
+./target/release/prite run examples/hello.prite
+./target/release/prite run examples/clothing_shop.prite
+./target/release/prite run examples/game_3d.prite
+./target/release/prite run examples/website_full.prite
+./target/release/prite run examples/ai_demo.prite
+./target/release/prite run examples/all_in_one.prite
+```
 
 ## Why PRiTE
 
@@ -95,23 +127,4 @@ prite run examples/all_in_one.prite
 - Python: slow and heavy for AI
 
 ## Made by Kapten
-## How to Use PRiTE
 
-### Method 1: Clone from GitLab in VS Code
-
-1. Open VS Code
-2. Press Cmd + Shift + P
-3. Type Git: Clone
-4. Paste https://gitlab.com/kaptenamv/prite.git
-5. Open the folder
-6. In Terminal run:
-   cargo build --release
-   ./target/release/PRiTE run test.prite
-
-### Method 2: Install PRiTE Extension from Marketplace
-
-1. Open VS Code
-2. Open Extensions (Cmd + Shift + X)
-3. Search PRiTE
-4. Click Install
-5. Open a .prite file and click Run
